@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime workspace
+.runtime/
+runtime_logs/
+reports/inference_tester/
+test_inference_inputs/
+
+# Local databases
+*.sqlite
+*.sqlite3
+database/smartymart.db
+database/*_check.db
+database/*_test.db
+!database/demo_smartymart.db
+
+# Generated synthetic data and training artifacts
+data/synthetic_temp/
+training_runs/
+models/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Archives and local packaging outputs
+*.zip
+_publish*/

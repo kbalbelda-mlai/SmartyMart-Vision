@@ -1,0 +1,2 @@
+-- Phase 2.1 SQL reference schema. SQLAlchemy creates the runtime schema during initialization.
+-- Key SQL features implemented: primary keys, foreign keys, partial unique indexes, soft delete fields, and dashboard views.
